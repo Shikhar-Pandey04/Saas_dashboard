@@ -1,0 +1,224 @@
+{
+  "contracts": [
+    {
+      "id": 1,
+      "name": "Software License Agreement - Microsoft",
+      "parties": ["TechCorp Inc.", "Microsoft Corporation"],
+      "startDate": "2024-01-15",
+      "expiryDate": "2025-01-15",
+      "status": "Active",
+      "riskScore": "Low",
+      "clauses": [
+        {
+          "title": "Payment Terms",
+          "summary": "Payment due within 30 days of invoice date",
+          "confidenceScore": 95
+        },
+        {
+          "title": "Termination Clause",
+          "summary": "Either party may terminate with 60 days written notice",
+          "confidenceScore": 88
+        },
+        {
+          "title": "Liability Limitation",
+          "summary": "Liability limited to contract value",
+          "confidenceScore": 92
+        }
+      ],
+      "aiInsights": {
+        "risks": [
+          {
+            "type": "Payment Risk",
+            "description": "Late payment penalties not clearly defined",
+            "severity": "Medium"
+          }
+        ],
+        "recommendations": [
+          {
+            "type": "Legal Review",
+            "description": "Consider adding force majeure clause",
+            "severity": "Low"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "snippet": "Payment shall be made within thirty (30) days...",
+          "relevanceScore": 94
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Service Agreement - AWS Cloud Services",
+      "parties": ["TechCorp Inc.", "Amazon Web Services"],
+      "startDate": "2023-06-01",
+      "expiryDate": "2024-12-31",
+      "status": "Renewal Due",
+      "riskScore": "Medium",
+      "clauses": [
+        {
+          "title": "Service Level Agreement",
+          "summary": "99.9% uptime guarantee with credits for downtime",
+          "confidenceScore": 97
+        },
+        {
+          "title": "Data Security",
+          "summary": "Compliance with SOC 2 and ISO 27001 standards",
+          "confidenceScore": 99
+        }
+      ],
+      "aiInsights": {
+        "risks": [
+          {
+            "type": "Renewal Risk",
+            "description": "Contract expires in 30 days - renewal needed",
+            "severity": "High"
+          },
+          {
+            "type": "Cost Risk",
+            "description": "Usage-based pricing may lead to unexpected costs",
+            "severity": "Medium"
+          }
+        ],
+        "recommendations": [
+          {
+            "type": "Renewal Action",
+            "description": "Initiate renewal process immediately",
+            "severity": "High"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "snippet": "Service availability shall be no less than 99.9%...",
+          "relevanceScore": 96
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Employment Contract - John Doe",
+      "parties": ["TechCorp Inc.", "John Doe"],
+      "startDate": "2024-03-01",
+      "expiryDate": "2025-03-01",
+      "status": "Active",
+      "riskScore": "Low",
+      "clauses": [
+        {
+          "title": "Compensation",
+          "summary": "Annual salary of $120,000 with quarterly reviews",
+          "confidenceScore": 100
+        },
+        {
+          "title": "Non-Disclosure Agreement",
+          "summary": "Confidentiality obligations extend 2 years post-employment",
+          "confidenceScore": 94
+        }
+      ],
+      "aiInsights": {
+        "risks": [
+          {
+            "type": "Compliance Risk",
+            "description": "Non-compete clause may not be enforceable in current jurisdiction",
+            "severity": "Low"
+          }
+        ],
+        "recommendations": [
+          {
+            "type": "Legal Review",
+            "description": "Review non-compete enforceability",
+            "severity": "Low"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "snippet": "Employee shall receive compensation of $120,000...",
+          "relevanceScore": 98
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Vendor Agreement - Office Supplies Co",
+      "parties": ["TechCorp Inc.", "Office Supplies Co"],
+      "startDate": "2023-01-01",
+      "expiryDate": "2023-12-31",
+      "status": "Expired",
+      "riskScore": "High",
+      "clauses": [
+        {
+          "title": "Delivery Terms",
+          "summary": "Delivery within 5 business days of order",
+          "confidenceScore": 85
+        }
+      ],
+      "aiInsights": {
+        "risks": [
+          {
+            "type": "Contract Expiry",
+            "description": "Contract has expired - new agreement needed",
+            "severity": "High"
+          }
+        ],
+        "recommendations": [
+          {
+            "type": "Contract Renewal",
+            "description": "Negotiate new vendor agreement",
+            "severity": "High"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "snippet": "Vendor shall deliver goods within five (5) business days...",
+          "relevanceScore": 87
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Partnership Agreement - StartupXYZ",
+      "parties": ["TechCorp Inc.", "StartupXYZ Ltd."],
+      "startDate": "2024-02-15",
+      "expiryDate": "2026-02-15",
+      "status": "Active",
+      "riskScore": "Medium",
+      "clauses": [
+        {
+          "title": "Revenue Sharing",
+          "summary": "60/40 revenue split on joint projects",
+          "confidenceScore": 91
+        },
+        {
+          "title": "Intellectual Property",
+          "summary": "Joint ownership of co-developed IP",
+          "confidenceScore": 89
+        }
+      ],
+      "aiInsights": {
+        "risks": [
+          {
+            "type": "IP Risk",
+            "description": "Joint IP ownership may complicate future licensing",
+            "severity": "Medium"
+          }
+        ],
+        "recommendations": [
+          {
+            "type": "IP Strategy",
+            "description": "Define clear IP licensing terms",
+            "severity": "Medium"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "snippet": "Revenue from joint projects shall be split 60% to TechCorp...",
+          "relevanceScore": 93
+        }
+      ]
+    }
+  ]
+}
